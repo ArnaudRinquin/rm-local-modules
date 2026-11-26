@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated.** This project is no longer maintained and is kept for reference only. Issues and pull requests are not monitored.
+
 # rm-local-modules
 
 [![Build Status](https://travis-ci.org/ArnaudRinquin/rm-local-modules.svg?branch=master)](https://travis-ci.org/ArnaudRinquin/rm-local-modules)
